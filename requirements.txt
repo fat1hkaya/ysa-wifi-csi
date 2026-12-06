@@ -1,0 +1,7 @@
+# Yerel çalıştırma için bağımlılıklar (Colab'da bu paketler hazır gelir)
+# Kurulum: pip install -r requirements.txt
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyter
